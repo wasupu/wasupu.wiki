@@ -4,4 +4,4 @@ The target of the project is explore Europa the Galilean satellite of Jupiter. W
 
 How can make real this idea?, you could be read the detailed [roadmap](https://github.com/wasupu/wasupu/wiki/roadmap). But briefly:
 
-Microrobots, many, small, low cost, autonomous robots. Swarm intelligence.
+**Microrobots, many, small, low cost, autonomous robots. Swarm intelligence.**

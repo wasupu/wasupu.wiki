@@ -15,7 +15,7 @@ Planetary exploration using minirobots is a complex task that must take into acc
 
 And must have at least following subsystems:
 
-* **Structure Hardware**: This structure must be rigid enough to provide an attachment for the rest of hardware elements (battery, Solar panels, Cameras, wheels, wings, sensors, CPU, Communication devices, etc).
+* **Structural Hardware**: This structure must be rigid enough to provide an attachment for the rest of hardware elements (battery, Solar panels, Cameras, wheels, wings, sensors, CPU, Communication devices, etc).
 Depending of the size we need a specific desing in order to minimize the energy neccesary to move the robot. We have several posibilities: spread like seeds (for example due to winds or flow) or move like an insect in a collaborating manner.
 
 

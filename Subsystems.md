@@ -6,7 +6,11 @@ Any robot capables of exploring a planet must have at least following subsystems
 
 * **Power supply**: Hardware and Sofware to provide power to rest of devices.
 
-* **Propulsion**: engine, Wheels, wings or any kind of propulsion elements
+* **Propulsion**: Engine, Wheels, wings or any kind of propulsion elements.
+
+* **CPU**: Hardware and software of main computer.
+
+* **Sensors**: Hardware and software of all sensors designed to gather data.
 
 
 

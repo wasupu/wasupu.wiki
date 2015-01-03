@@ -20,7 +20,7 @@ Depending of the size we need a specific desing in order to minimize the energy 
 
 Talking about spread like a seeds we draft the following design:
 
-![](wasupu/FluffBot_JAM_v1.0.jpg)
+![](wasupu/wasupu/FluffBot_JAM_v1.0.jpg)
 
 
 * **Communications**: Hardware and Software neccesary for data and commands transmission.

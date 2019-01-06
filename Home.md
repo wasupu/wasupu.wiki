@@ -6,5 +6,7 @@ Why Europa?, our target is find life out of the earth planet, the possible exist
 
 In this wiki you can find:
 
-* The current [roadmap](https://github.com/wasupu/wasupu/wiki/roadmap).
+* The current [roadmap](https://github.com/wasupu/wasupu/wiki/roadmap). It's not very detailed, and it's only for the next two or three steps in a road of a thousand.
+* Some [ideas](https://github.com/wasupu/wasupu/wiki/ideas). Different people ideas, related with the project.
+* [References](https://github.com/wasupu/wasupu/wiki/references). Books, links, courses, videos, and all the things you must know. 
 

@@ -27,7 +27,7 @@
 
 ### Scala libraries
 
-* [Machine learning] (http://www.scalanlp.org/) 
+* [Machine learning](http://www.scalanlp.org/) 
 
 ### Available physical resources
 

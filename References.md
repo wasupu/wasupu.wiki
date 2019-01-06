@@ -35,10 +35,6 @@
 * 1 RCX 1.0 brick
 * 1 NXT Brick
 
-## Brainstorming
-
-[[Brainstorming]]
-
 ### Links
 
 * http://widget.smartycenter.com/video/programmable-self-assembly-in-a-thousand-robot-swarm/729503/9170/1

@@ -6,4 +6,4 @@ Why Europa?, our target is find life out of the earth planet, the possible exist
 
 How can make real this idea?, you could be read the detailed [roadmap](https://github.com/wasupu/wasupu/wiki/roadmap). But briefly:
 
-** Microrobots, many, small, low cost, autonomous robots. Swarm intelligence.**
+**Microrobots, many, small, low cost, autonomous robots. Swarm intelligence.**

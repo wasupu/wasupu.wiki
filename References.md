@@ -8,7 +8,7 @@
 
 ### Courses
 
-* [Edx autonomous robots] (https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-0)
+* [Edx autonomous robots](https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-0)
 * [Artificial intelligence for robotics](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373) 
 * [Robotic specialization] (https://www.coursera.org/specializations/robotics)
 

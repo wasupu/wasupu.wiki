@@ -10,12 +10,12 @@
 
 * [Edx autonomous robots](https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-0)
 * [Artificial intelligence for robotics](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373) 
-* [Robotic specialization] (https://www.coursera.org/specializations/robotics)
+* [Robotic specialization](https://www.coursera.org/specializations/robotics)
 
 ### Conferences
 
 * [The making of XRobots](http://www.infoq.com/presentations/xrobots)
-* [Machine learning controller. Video]  (https://www.youtube.com/watch?v=w2itwFJCgFQ)
+* [Machine learning controller. Video](https://www.youtube.com/watch?v=w2itwFJCgFQ)
 
 ### References to construct a prototype
 

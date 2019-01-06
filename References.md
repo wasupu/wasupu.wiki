@@ -8,9 +8,10 @@
 
 ### Courses
 
-* [Edx autonomous robots](https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-0)
-* [Artificial intelligence for robotics](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373) 
-* [Robotic specialization](https://www.coursera.org/specializations/robotics)
+* [Edx. Autonomous robots](https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-0)
+* [Udacity. Artificial intelligence for robotics](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373) 
+* [Coursera. Robotic specialization](https://www.coursera.org/specializations/robotics)
+* [Coursera. Deep learning](https://www.coursera.org/specializations/deep-learning)
 
 ### Conferences
 
@@ -39,6 +40,7 @@
 [[Brainstorming]]
 
 ### Links
+
 * http://widget.smartycenter.com/video/programmable-self-assembly-in-a-thousand-robot-swarm/729503/9170/1
 * http://www.sciencemag.org/content/345/6198/795
 * http://www.sciencemag.org/content/343/6172/754

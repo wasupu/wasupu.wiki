@@ -83,7 +83,7 @@ Sensors: Hardware and software of all sensors designed to gather data.
 
 # Space ship trajectories
 
-https://trajbrowser.arc.nasa.gov/index.php
+* https://trajbrowser.arc.nasa.gov/index.php
 
 # Mars rovers
 
